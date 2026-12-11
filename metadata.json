@@ -1,0 +1,6 @@
+{
+  "name": "AttritionLens: HR Attrition Story Desk",
+  "description": "Executive HR attrition analytics desk for analyzing employee exits, cohort drivers, and retention signals from April 1, 2025 to March 31, 2026 with Excel (.xlsx) and CSV import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
